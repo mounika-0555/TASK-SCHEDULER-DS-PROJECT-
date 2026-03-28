@@ -1,0 +1,19 @@
+--- TASK RECORDS ---
+
+--- CREATED TASKS ---
+DS | 29-03-2026
+JAVA | 30-03-2026
+FWD | 01-04-2026
+
+--- ACTIVE TASKS ---
+Task ID: 1 | Name: FWD | Deadline: 01-04-2026
+Task ID: 2 | Name: JAVA | Deadline: 30-03-2026
+
+--- COMPLETED TASKS ---
+DS | 29-03-2026
+
+--- SEARCHED TASKS ---
+JAVA | 30-03-2026
+
+--- UNDO TASKS ---
+DS | 29-03-2026
